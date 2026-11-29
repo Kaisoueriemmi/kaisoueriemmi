@@ -1,10 +1,10 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=200&section=header&text=Kais%20Oueriemmi&fontSize=55&fontColor=c0caf5&fontAlignY=35&desc=DevOps%20%26%20Site%20Reliability%20Engineer&descSize=20&descAlignY=58&descColor=7dcfff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=200&section=header&text=Kais%20Oueriemmi&fontSize=55&fontColor=c0caf5&fontAlignY=35&desc=DevOps%20and%20Site%20Reliability%20Engineer&descSize=20&descAlignY=58&descColor=7dcfff&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=M2+DevOps+%26+SRE+%40+Horizon+School+of+Digital+Technologies;Kubernetes+%E2%80%A2+GitOps+%E2%80%A2+DevSecOps+%E2%80%A2+AWS;Building+reliable%2C+automated+infrastructure;Open+to+a+PFE+internship+from+February+2027+%F0%9F%87%AA%F0%9F%87%BA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=M2+DevOps+and+SRE+%40+Horizon+School+of+Digital+Technologies;Kubernetes+%E2%80%A2+GitOps+%E2%80%A2+DevSecOps+%E2%80%A2+AWS;Building+reliable%2C+automated+infrastructure;Open+to+a+PFE+internship+from+February+2027+%F0%9F%87%AA%F0%9F%87%BA" alt="Typing SVG" />
 </a>
 
 <br/><br/>
